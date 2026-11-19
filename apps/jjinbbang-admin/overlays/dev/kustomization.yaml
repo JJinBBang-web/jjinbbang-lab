@@ -10,7 +10,7 @@ images:
     digest: sha256:e651766857542c4bc39e1bc090fecc73cee3f623b1f8a39d6583f53d2981bb95
   - name: ghcr.io/jjinbbang-web/jjinbbang-admin
     newName: ghcr.io/jjinbbang-web/jjinbbang-admin
-    digest: sha256:8f2b5e2841d25a44b5c0bd7727bb1c50bd80852febe04d3d4b9ef69be3966501
+    digest: sha256:b36f2f35fb984228cb9b5f8284a821a7e279cb5092f92aa00803865f0e03033f
 patches:
   - path: configmap-patch.yaml
   - path: deployment-patch.yaml

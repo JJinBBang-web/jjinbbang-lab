@@ -6,7 +6,7 @@ resources:
   - namespace.yaml
 images:
   - name: ghcr.io/jjinbbang-web/jjinbbang-api
-    digest: sha256:e1f9dabd4670d3336b75b667678a2dce90def17cb497656cbd31bff53df852ec
+    digest: sha256:eab44ad5bc937b12d0e28ef7c0e2551c689cb041a2549bcd3637d2e95fbc0d7f
 patches:
   - path: configmap-patch.yaml
   - path: deployment-patch.yaml
